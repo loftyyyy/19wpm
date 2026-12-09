@@ -1,6 +1,7 @@
 import { lazy, Suspense } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import PageFallback from './Components/PageFallback';
+import BackendNotice from './Components/BackendNotice';
 import TypingSkeleton from './Components/TypingTest/TypingSkeleton';
 import { preloadSolo } from './routes/preloadSolo';
 
@@ -19,6 +20,7 @@ const Race = lazy(() => import('./Pages/Race'));
 export default function App() {
   return (
     <Router>
+      <BackendNotice />
       <Suspense fallback={<PageFallback />}>
         <Routes>
           <Route path="/" element={<LandingPage />} />
