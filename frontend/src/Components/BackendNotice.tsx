@@ -21,8 +21,11 @@ export default function BackendNotice() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex items-center justify-between gap-4">
         <p className="text-xs sm:text-sm font-sans text-text-sub transition-theme">
-          Backend features are temporarily unavailable while we replenish our
-          Azure credits. Some features may not work. Thanks for your patience.
+          19wpm is a student project. I'm a student developer, and my Azure
+          Student Developer Pack credits have run out. Backend features —
+          accounts, saved results, leaderboards, and multiplayer races — are
+          temporarily unavailable. Solo typing practice still works. Thanks
+          for your patience while I sort out hosting.
         </p>
         <button
           onClick={dismiss}
